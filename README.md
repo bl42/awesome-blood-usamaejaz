@@ -170,6 +170,7 @@ Blood is early pre-alpha and changes often, with no backward compatibility befor
 - [php-blood](https://github.com/artisan-build/php-blood) - Experiment in reproducing PHP 8.5 behavior in Blood.
 - [bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn) - CommonMark to HTML renderer.
 - [blood-contrib](https://github.com/yuseferi/blood-contrib) - Community packages for Blood in one repository that takes pull requests.
+- [graphql-blood](https://github.com/bl42/graphql-blood) - Experimental GraphQL server library with typed resolvers, DataLoader batching and HTTP routing.
 
 ### Rewrites of Famous Tools
 
